@@ -1,0 +1,17 @@
+# Core Deep Learning Framework
+torch>=2.0.0
+# Pillow for image handling
+Pillow>=9.0.0
+# Hugging Face Libraries for Model and Pipeline
+diffusers>=0.28.0
+transformers>=4.40.0
+# Essential dependencies required by diffusers/transformers/scikit-learn
+numpy>=1.26.0
+pandas>=2.0.0
+scikit-learn>=1.4.0
+# If you are using Streamlit (as suggested by your traceback):
+# streamlit>=1.0.0
+
+# Optional: For better GPU performance if available
+# accelerate
+# bitsandbytes
